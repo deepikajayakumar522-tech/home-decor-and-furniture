@@ -1,3 +1,9 @@
 node_modules/
 .env
+.env.*
+!.env.example
 dist/
+*.db
+*.log
+.DS_Store
+Thumbs.db
